@@ -1,0 +1,40 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (912,42)<button class='st-emotion-cache-56t4jv ef3psqc5' />
+	[1] (912,42)<div  />
+Deploy
+[2] (980,42)<span  />
+	[3] (980,42)<button class='st-emotion-cache-1c1dhci ef3psqc4' />
+[4] (20,42)<button class='st-emotion-cache-1c1dhci ef3psqc4' />
+[5] (500,500)<section class='main st-emotion-cache-uf99v8 ea3mdgi8' scrollable='true' />
+	🖼️  Image Detection
+	🎬  Video Detection
+	📷  Webcam (Live)
+	ℹ️  About & Guide
+	📸 Upload an Image
+	[6] (500,189)<label class='st-emotion-cache-1v59wlb e1y5xkzn3' />
+		Drop an image here (JPG, PNG, WEBP, BMP)
+	[7] (500,287)<section aria-label='Drop an image here (JPG, PNG, WEBP, BMP)' class='st-emotion-cache-wdk47b e1b2p2ww15' role='button' />
+		[8] (227,287)<div  />
+			[9] (62,287)<span  />
+			[10] (251,287)<div  />
+				[11] (251,268)<span >Drag and drop file
+here />
+				[12] (251,313)<small >Limit 200MB per file
+• JPG, JPEG, PNG, WEBP, BMP />
+		[13] (902,287)<button class='st-emotion-cache-t894sv ef3psqc12'>Browse files />
+	🖼️
+	Upload an image to start detection
+	Supports JPG, PNG, WEBP, BMP · Max 200 MB
+	VisionX Detector · Built with
+	♥
+	using
+	Streamlit
+	+
+	YOLOv8
+	+
+	OpenCV
+
+</current_dom>

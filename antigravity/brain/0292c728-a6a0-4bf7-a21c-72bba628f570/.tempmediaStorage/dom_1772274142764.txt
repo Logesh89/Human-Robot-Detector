@@ -1,0 +1,64 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (806,42)<label class='st-emotion-cache-klqnuk en6cib64'>Running... />
+[1] (874,42)<button class='st-emotion-cache-56t4jv ef3psqc5'>Stop />
+[2] (933,42)<button class='st-emotion-cache-ogc2de ef3psqc5' />
+	[3] (933,42)<div  />
+		[4] (933,42)<span >Deploy />
+[5] (980,42)<span  />
+	[6] (980,42)<button class='st-emotion-cache-1c1dhci ef3psqc4' />
+[7] (154,502)<div class='st-emotion-cache-6qob1r eczjsme3' scrollable='true' />
+	[8] (281,46)<button class='st-emotion-cache-ogc2de ef3psqc5' />
+	🤖
+	VisionX
+	Human · Robot Detector
+	⚙️ Model Settings
+	[9] (151,579)<label class='st-emotion-cache-1v59wlb e1y5xkzn3' />
+		YOLOv8 Model Size
+	[10] (151,642)<div  />
+		[11] (151,642)<div  />
+			[12] (137,642)<div  />
+				[13] (76,642)<div >Nano (Fastest) />
+				[14] (122,642)<div  />
+					[15] (122,642)<input aria-label='Selected Nano (Fastest). YOLOv8 Model Size' class='st-ae st-af st-ag st-ah st-ai st-aj st-b6 st-c9 st-cp st-bo st-cb st-bu st-bv st-bw st-bx st-by st-bs st-bz st-c0 st-c1 st-cc st-c2 st-c3 st-c4 st-c5 st-c6' role='combobox' />
+			[16] (265,642)<div  />
+	[17] (151,727)<label class='st-emotion-cache-1v59wlb e1y5xkzn3' />
+		Confidence Threshold
+	[18] (151,783)<div  />
+		[19] (151,792)<div  />
+			[20] (103,792)<div aria-label='Confidence Threshold' class='st-emotion-cache-w4hcn8 ew7r33m3' role='slider' />
+				[21] (103,770)<div >0.35 />
+	0.10
+	0.90
+[22] (310,502)<div  />
+	[23] (310,502)<div  />
+[24] (654,500)<section class='main st-emotion-cache-uf99v8 ea3mdgi8' scrollable='true' />
+	📷 Live Webcam Detection
+	📷
+	💡
+	Note
+	: Webcam access requires running locally. Each click captures a snapshot from your webcam and runs detection.
+	[25] (411,332)<button class='st-emotion-cache-1ug7dc0 ef3psqc12' />
+		[26] (411,332)<div  />
+			[27] (411,332)<p >📷 Capture & Detect />
+	[28] (573,291)<label class='st-emotion-cache-1v59wlb e1y5xkzn3' />
+		Camera Index
+	[29] (544,355)<input aria-label='Camera Index' class='st-ak st-bt st-ey st-f0 st-ez st-f1 st-bu st-bw st-bv st-bx st-bz st-am st-g7 st-bo st-au st-dr st-bh st-bi st-bj st-bk st-ae st-af st-ag st-ah st-ai st-aj st-b6 st-g8 st-g9' />
+	[30] (631,355)<button class='step-up st-emotion-cache-1755b4f e116k4er1' />
+	📡 Continuous Mode (External Tool)
+	For true real-time detection, Streamlit's architecture limits live streaming.
+        Use the button above to capture individual frames. For continuous video,
+        run the detection script directly:
+	python run_webcam.py
+	VisionX Detector · Built with
+	♥
+	using
+	Streamlit
+	+
+	YOLOv8
+	+
+	OpenCV
+
+</current_dom>

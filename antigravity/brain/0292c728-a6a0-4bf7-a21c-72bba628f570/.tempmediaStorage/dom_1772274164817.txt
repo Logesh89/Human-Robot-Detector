@@ -1,0 +1,60 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (933,42)<button class='st-emotion-cache-ogc2de ef3psqc5' />
+	[1] (933,42)<div  />
+		[2] (933,42)<span >Deploy />
+[3] (980,42)<span  />
+	[4] (980,42)<button class='st-emotion-cache-1c1dhci ef3psqc4' />
+[5] (154,502)<div class='st-emotion-cache-6qob1r eczjsme3' scrollable='true' />
+	[6] (281,46)<button class='st-emotion-cache-ogc2de ef3psqc5' />
+	🤖
+	VisionX
+	Human · Robot Detector
+	⚙️ Model Settings
+	[7] (151,579)<label class='st-emotion-cache-1v59wlb e1y5xkzn3' />
+		YOLOv8 Model Size
+	[8] (151,642)<div  />
+		[9] (151,642)<div  />
+			[10] (137,642)<div  />
+				[11] (76,642)<div >Nano (Fastest) />
+				[12] (122,642)<div  />
+					[13] (122,642)<input aria-label='Selected Nano (Fastest). YOLOv8 Model Size' class='st-ae st-af st-ag st-ah st-ai st-aj st-b6 st-c9 st-cp st-bo st-cb st-bu st-bv st-bw st-bx st-by st-bs st-bz st-c0 st-c1 st-cc st-c2 st-c3 st-c4 st-c5 st-c6' role='combobox' />
+			[14] (265,642)<div  />
+	[15] (151,727)<label class='st-emotion-cache-1v59wlb e1y5xkzn3' />
+		Confidence Threshold
+	[16] (151,783)<div  />
+		[17] (151,792)<div  />
+			[18] (103,792)<div aria-label='Confidence Threshold' class='st-emotion-cache-w4hcn8 ew7r33m3' role='slider' />
+				[19] (103,770)<div >0.35 />
+	0.10
+	0.90
+[20] (310,502)<div  />
+	[21] (310,502)<div  />
+[22] (654,500)<section class='main st-emotion-cache-uf99v8 ea3mdgi8' scrollable='true' />
+	📷
+	💡
+	Note
+	: Webcam access requires running locally. Each click captures a snapshot from your webcam and runs detection.
+	[23] (411,237)<button class='st-emotion-cache-1ug7dc0 ef3psqc12' />
+		[24] (411,237)<div  />
+			[25] (411,237)<p >📷 Capture & Detect />
+	[26] (573,196)<label class='st-emotion-cache-1v59wlb e1y5xkzn3' />
+		Camera Index
+	[27] (544,259)<input aria-label='Camera Index' class='st-ak st-bt st-ey st-f0 st-ez st-f1 st-bu st-bw st-bv st-bx st-bz st-am st-g7 st-bo st-au st-dr st-bh st-bi st-bj st-bk st-ae st-af st-ag st-ah st-ai st-aj st-b6 st-g8 st-g9' />
+	[28] (631,259)<button class='step-up st-emotion-cache-1755b4f e116k4er1' />
+	Captured Frame
+	TypeError
+	: ImageMixin.image() got an unexpected keyword argument 'use_container_width'
+	Traceback:
+	[29] (652,723)<pre class='st-emotion-cache-nps9tx e1dl0tyv0' scrollable='true' />
+		File "C:\Users\LOGESH S\AppData\Local\Programs\Python\Python311\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 542, in _run_script
+    exec(code, module.__dict__)
+		File "C:\Users\LOGESH S\.gemini\antigravity\scratch\human-robot-detector\app.py", line 666, in <module>
+    st.image(cv2.cvtColor(frame, cv2.COLOR_BGR2RGB), use_container_width=True)
+		File "C:\Users\LOGESH S\AppData\Local\Programs\Python\Python311\Lib\site-packages\streamlit\runtime\metrics_util.py", line 397, in wrapped_func
+    result = non_optional_func(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+</current_dom>
